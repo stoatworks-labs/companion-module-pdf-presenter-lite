@@ -101,6 +101,11 @@ typo can't change the look of a live show.
 | Action                                   | What it does                 |
 | ---------------------------------------- | ---------------------------- |
 | Pause auto-advance / Resume auto-advance | Hold and release a timed run |
+| Loop                                     | Toggle, or set on or off     |
+
+With Loop on, Next from the last slide goes back to the first, for every Next and for the
+auto-advance timer. It needs a version of PDF Presenter newer than 1.8.0; an older app ignores
+the action.
 
 **Protocol control**
 
@@ -117,13 +122,14 @@ typo can't change the look of a live show.
 
 ## Feedbacks
 
-Four, and only four:
+Five, and only five:
 
 - **Slideshow state:** edit / running / running-with-auto-advance-paused.
 - **Slide transition effect:** lights when the chosen effect is the one selected.
 - **Slide transition direction:** lights when the chosen direction is the one selected. The app
   keeps a direction set even under an effect that ignores it, so pair it with the effect feedback
   if that matters.
+- **Loop enabled:** lights while Loop is on.
 - **OSC file access enabled**.
 
 > **I've left out a feedback for "laser pointer on" or "auto-advance enabled" on purpose.** The

@@ -108,6 +108,9 @@ function handleMessage(self, oscMsg) {
     case "/slideshow/transition/duration":
       self.state.transitionDuration = args[0]?.value ?? 0;
       break;
+    case "/slideshow/loop/enabled":
+      self.state.loopEnabled = !!args[0]?.value;
+      break;
     case "/files/enabled":
       self.state.filesEnabled = !!args[0]?.value;
       break;

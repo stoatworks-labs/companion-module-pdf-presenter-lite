@@ -260,6 +260,38 @@ await check("feedback tracks the effect the app last reported", () => {
   );
 });
 
+console.log("\n== loop ==");
+await check(
+  "the loop action toggles with no argument, and sets with 1 or 0",
+  async () => {
+    const sent = [];
+    const capturing = {
+      ...self,
+      oscSend: (host, port, address, args) => sent.push({ address, args }),
+    };
+    UpdateActions(capturing);
+    const fired = { ...actions };
+    UpdateActions(self);
+
+    await fired.set_loop.callback({ options: { mode: "toggle" } });
+    await fired.set_loop.callback({ options: { mode: "on" } });
+    await fired.set_loop.callback({ options: { mode: "off" } });
+
+    assert.ok(sent.every((m) => m.address === "/pdfpresenter/slideshow/loop"));
+    assert.deepEqual(sent[0].args, []);
+    assert.deepEqual(sent[1].args, [{ type: "i", value: 1 }]);
+    assert.deepEqual(sent[2].args, [{ type: "i", value: 0 }]);
+  },
+);
+await check("feedback tracks the loop state the app last reported", () => {
+  const probe = { ...self, state: { ...self.state, loopEnabled: true } };
+  UpdateFeedbacks(probe);
+  const captured = feedbacks;
+  UpdateFeedbacks(self);
+  assert.equal(captured.loopEnabled.callback({ options: {} }), true);
+  assert.equal(feedbacks.loopEnabled.callback({ options: {} }), false);
+});
+
 console.log("\n== transport ==");
 await check("connect opens the listen port", async () => {
   await oscListener.connect(self);

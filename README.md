@@ -36,17 +36,17 @@ All builds, checksums and release notes: [github.com/stoatworks-labs/companion-m
   slide, go to a named section (or the next/previous section), start/stop
   the Output window, toggle black/white screen, toggle the laser pointer
   overlay, set the current slide as the desktop wallpaper, pause/resume timed
-  auto-advance, set the slide transition (effect, direction and duration,
+  auto-advance, turn Loop on or off, set the slide transition (effect, direction and duration,
   all together or one at a time), enable/disable OSC actions or feedback, ask
   for a feedback refresh, set the watched folder, ask for its file list, and
   open a file from it by name.
 - **Feedbacks:** _Slideshow state_ (edit / running / running-with-auto-advance-paused),
-  _Slide transition effect_, _Slide transition direction_, and
+  _Slide transition effect_, _Slide transition direction_, _Loop enabled_, and
   _OSC file access enabled_.
 - **Variables:** presentation name, slide count (total and visible),
   state, current slide, slides remaining, current section index/name/
   slides-remaining, derived previous/next section name and first slide,
-  file-access-enabled, watched folder (relative and full path), the
+  loop-enabled, file-access-enabled, watched folder (relative and full path), the
   watched folder's file count/name list, and the current transition
   (effect, direction, duration, plus the whole thing as JSON).
 - The section and file-open actions give you a live dropdown of whatever the

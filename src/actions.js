@@ -242,6 +242,34 @@ export default function UpdateActions(self) {
       options: [],
       callback: async () => send(self, "/slideshow/resume"),
     },
+    // No argument toggles in the app; 1 and 0 set it outright, so a button can
+    // be made safe to press twice.
+    set_loop: {
+      name: "Loop (Next from the last slide goes to the first)",
+      options: [
+        {
+          id: "mode",
+          type: "dropdown",
+          label: "Loop",
+          choices: [
+            { id: "toggle", label: "Toggle" },
+            { id: "on", label: "On" },
+            { id: "off", label: "Off" },
+          ],
+          default: "toggle",
+        },
+      ],
+      callback: async (event) => {
+        const mode = event.options.mode;
+        send(
+          self,
+          "/slideshow/loop",
+          mode === "on" || mode === "off"
+            ? [{ type: "i", value: mode === "on" ? 1 : 0 }]
+            : [],
+        );
+      },
+    },
     enable_actions: {
       name: "Enable OSC actions",
       options: [],

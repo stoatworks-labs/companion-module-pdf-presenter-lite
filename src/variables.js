@@ -22,6 +22,7 @@ export default function UpdateVariableDefinitions(self) {
       name: 'Name of next section ("End of deck" if this is the last)',
     },
     nextSectionFirstSlide: { name: "First slide of next section" },
+    loopEnabled: { name: "Whether Loop is on" },
     fileAccessEnabled: { name: "Whether OSC file-open access is enabled" },
     activeFolder: { name: "Watched folder, relative to home directory" },
     activeFolderFullPath: { name: "Watched folder, full path" },

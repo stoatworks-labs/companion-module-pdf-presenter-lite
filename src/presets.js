@@ -258,6 +258,20 @@ export default function UpdatePresets(self) {
     actions: [{ actionId: "resume_auto_advance", options: {} }],
   });
 
+  // Lights from the app's own report, as the transition buttons do.
+  presets.loop = preset({
+    name: "Toggle Loop",
+    text: "LOOP",
+    actions: [{ actionId: "set_loop", options: { mode: "toggle" } }],
+    feedbacks: [
+      {
+        feedbackId: "loopEnabled",
+        options: {},
+        style: { bgcolor: BLUE, color: WHITE },
+      },
+    ],
+  });
+
   // --- Files ----------------------------------------------------------------
   presets.open_file = preset({
     name: "Open a file from the watched folder (edit the name)",
@@ -370,7 +384,7 @@ export default function UpdatePresets(self) {
           id: "auto-main",
           type: "simple",
           name: "Auto-advance",
-          presets: ["pause_auto", "resume_auto"],
+          presets: ["pause_auto", "resume_auto", "loop"],
         },
       ],
     },

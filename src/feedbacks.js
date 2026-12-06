@@ -65,6 +65,16 @@ export default function UpdateFeedbacks(self) {
       callback: (feedback) =>
         self.state.transitionDirection === feedback.options.direction,
     },
+    // Reported by the app as a value of its own, so this is real state.
+    loopEnabled: {
+      type: "boolean",
+      name: "Loop enabled",
+      description:
+        "Highlights the button while Loop is on: Next from the last slide goes back to the first.",
+      defaultStyle: { bgcolor: 0x0066cc, color: 0xffffff },
+      options: [],
+      callback: () => !!self.state.loopEnabled,
+    },
     filesEnabled: {
       type: "boolean",
       name: "OSC file access enabled",
