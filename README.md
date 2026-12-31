@@ -124,6 +124,13 @@ npm run package  # builds a distributable module package
 
 ## What changed
 
+### 1.4.0
+
+**Loop.** A new action, feedback, variable and preset for PDF Presenter's Loop option:
+with it on, Next from the last slide goes back to the first. It needs a PDF Presenter newer
+than 1.8.0; an older app ignores the action. Dependencies: `ws` 8.23.4 by override, which clears its open high-severity
+advisory, plus routine updates.
+
 ### 1.3.2
 
 **Plain host and port fields.** The connection's host is now a plain text field and its
