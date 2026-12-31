@@ -19,12 +19,12 @@ extra to install on the app end: you turn OSC on in its titlebar, and that's it.
 
 ## Download
 
-**[v1.3.2](https://github.com/stoatworks-labs/companion-module-pdf-presenter-lite/releases/tag/v1.3.2)**
+**[v1.4.0](https://github.com/stoatworks-labs/companion-module-pdf-presenter-lite/releases/tag/v1.4.0)**
 
 This release contains:
 
 - [`companion-module-pdf-presenter-lite-pkg.tgz`](https://github.com/stoatworks-labs/companion-module-pdf-presenter-lite/releases/latest/download/companion-module-pdf-presenter-lite-pkg.tgz) — npm package, 56 KB
-- [`pdf-presenter-lite-1.3.2.tgz`](https://github.com/stoatworks-labs/companion-module-pdf-presenter-lite/releases/download/v1.3.2/pdf-presenter-lite-1.3.2.tgz) — npm package, 56 KB
+- [`pdf-presenter-lite-1.4.0.tgz`](https://github.com/stoatworks-labs/companion-module-pdf-presenter-lite/releases/download/v1.4.0/pdf-presenter-lite-1.4.0.tgz) — npm package, 56 KB
 
 All builds, checksums and release notes: [github.com/stoatworks-labs/companion-module-pdf-presenter-lite/releases](https://github.com/stoatworks-labs/companion-module-pdf-presenter-lite/releases).
 
